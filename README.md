@@ -1,14 +1,7 @@
 This is a sample load test project, demonstrating jmeter and maven integration.
-Please don't execute it with more than 1 thread as it uses publicly available application
+Please don't execute it with more than 1 thread as it uses publicly available test application (No guarantee of up time)
 
-You can set up a CI build based on this project and parameterize build as -
-
-![Parameterized CI build](http://www.awesomescreenshot.com/upload/18268/18496/ca7668b5-b02b-4574-6602-3154ae947aec.png)
-
-And now you can provide these values from building the job - 
-
-![Execute CI Build](http://www.awesomescreenshot.com/upload/18268/18496/97c57696-fc89-479e-6f47-d518fce80b49.png)
-
+You can set up a CI build based on this project and parameterize build and you can also provide these values when building the job.
 
 To execute test locally execute following command - 
 
