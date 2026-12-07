@@ -1,0 +1,14 @@
+# Maven output
+target/
+
+# JMeter
+jmeter.log
+
+# IDE and OS files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+.DS_Store
